@@ -1128,7 +1128,7 @@ Running record of work on Prachi Garella’s personal website. Append an entry a
 
 ### Remaining work
 
-- Publish and verify changed pages, CV, sitemap, and four new images. Completed-book freshness beyond October 25 remains unverified unless the user supplies newer details.
+- Published in commit `902f7fd`. [GitHub Pages deployment 41917126322](https://github.com/PrachiGarella/prachigarella.github.io/actions/runs/41917126322) completed successfully. All four changed pages, the CV, sitemap, and four new images return HTTP 200 and match local files byte for byte. Earlier local documentation checkpoints were included in this commit. No publication work remains. Completed-book freshness beyond October 25 and rendered browser checks remain unverified as noted above.
 
 ## Entry template
 
