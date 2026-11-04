@@ -1071,6 +1071,65 @@ Running record of work on Prachi Garella’s personal website. Append an entry a
 
 - None. HTML structure, unique IDs/attributes, ARIA targets, local assets/anchors, four-card counts, dates/ratings, half-star glyph availability, unchanged form endpoint, sitemap, and whitespace checks passed. Published commit `e5cfc4d`; [GitHub Pages deployment 40776933994](https://github.com/PrachiGarella/prachigarella.github.io/actions/runs/40776933994) completed successfully. Live Books HTML, sitemap, and both new cover images match the local files byte for byte. Rendered browser checks remain unavailable.
 
+## 2026-10-28 — Worklog checkpoint after book update
+
+### Completed
+
+- Confirmed the user-approved book refresh is published and its live-file verification is recorded above. Website commit: `e5cfc4d`; verification record: `ce96472`, both pushed to origin/main.
+- Current featured books: AI Ethics (currently reading); Down and Out in Paris and London (3/5, finished October 25); Of Mice and Men (4/5, finished October 23); What I Talk About When I Talk About Running (3.5/5, finished October 22).
+- The supplied Goodreads screenshot resolved the missing completed-book details from the earlier retry. That earlier request for dates and ratings is no longer outstanding.
+
+### Validation and observations
+
+- Reviewed the worklog, latest commits, and working-tree status. This checkpoint is documentation only; no new content audit or deployment verification was performed.
+- Retained the earlier notes on source access limits, unavailable browser rendering, future-improvement suggestions, and historical ratings. Unrelated local changes remain untouched.
+
+### Remaining work
+
+- None for the requested book update. This checkpoint is saved locally in WORKLOG.md.
+
+## 2026-10-29 — Project checkpoint
+
+### Completed
+
+- Reviewed the latest worklog entries and Git history at the user's request. The October 28 Instagram and book refreshes and their successful publication checks are recorded above.
+- Confirmed the latest local commit is `ce96472`, recording verification of the book update in `e5cfc4d`. Preserved the October 28 local checkpoint and all earlier entries.
+
+### Validation and observations
+
+- Checked working-tree status. Only the worklog is edited for this checkpoint; existing .DS_Store changes, the old CV deletion, and untracked HEIC photos remain untouched.
+- No new website content changes, source refresh, browser checks, or live deployment checks were performed today. The most recent recorded live verification remains October 28.
+- Future book refreshes should retain the screenshot-confirmed ratings and distinguish verified source data from unavailable Goodreads/X information. The future-improvement backlog remains suggestions, not an approved redesign.
+
+### Remaining work
+
+- No website implementation work is pending from the completed refresh. The October 28 and October 29 documentation checkpoints remain saved locally and uncommitted.
+
+## 2026-11-04 — Refresh social posts, current reads, and CV
+
+### Completed
+
+- Refreshed Social-Media.html with the October 28 QCD existence-proof explainer and November 1 (UTC) Halloween carousel. Downloaded and visually inspected both previews. Retained six cards, four science/outreach and two personal, newest first; replaced the September physics reel and October zoo carousel. The two personal selections are the only personal posts in the October 22–November 4 window. Dates continue to use UTC consistently with earlier cards.
+- Updated three of the four X features with the October 26 QCD discussion, October 17 podcast-promotion reflection, and October 16 Riemann-hypothesis/book post, verified through official oEmbed responses. Retained the October 14 paper announcement and the existing scrollable panel.
+- Featured Kitchen and The Great Gatsby as the two current reads, verified from the live Goodreads profile, alongside Down and Out in Paris and London (3/5, October 25) and Of Mice and Men (4/5, October 23). Downloaded and inspected official Goodreads cover images. AI Ethics remains a current read on Goodreads but rotates out of the four-card selection; Murakami's confirmed 3.5/5 rating remains recorded above for future display.
+- Replaced assets/resume.pdf with the October 28 master academic CV from Postdoc Applications/Perpmanent_Docs, including expanded publication author lists, the current research list, and corrected teaching roles/dates. Versioned all three CV links to 20261028 and updated the sitemap dates for the four changed pages.
+- Preserved earlier local worklog checkpoints and unrelated local changes. Future-improvement ideas remain suggestions, not an approved redesign.
+
+### Validation and observations
+
+- Windsor.ai Instagram discovery and normal reads returned 13 posts from September 1–November 4, with fetch time November 4 at 21:27:32 UTC. No forced refresh, Instagram publishing, or comment action was used.
+- The directly fetched Goodreads profile confirms Kitchen, The Great Gatsby, and AI Ethics are currently reading. Both RSS feeds return 404 and the completed shelf redirects to sign-in. Retained screenshot-confirmed completed-book ratings/dates and asked for any newer completions. The page explicitly distinguishes the November 4 current-read check from the October 28 completed-rating confirmation.
+- Live X profile contents were accessible; all three added posts were verified as authored by @garellaprachi through official oEmbed, and the more informative October 26 post was selected over the same-day reaction GIF.
+- Official podcast RSS still lists Scott Aaronson, Season 3 Episode 1, as the newest episode. INSPIRE returns the same four papers and publication statuses. The live Eventbrite page and structured event data confirm November 17, 6–8 p.m. CST, Patterson Park Patio Bar; the existing concise listing needs no change.
+- The CV source worklog records approved October 28 teaching corrections. Rendered and visually inspected both pages with macOS PDFKit; no clipping or pagination issues observed. Website PDF is copied unchanged, SHA256 0c9764e9cfe7b78ada3043a5f0bd84619dd0d94dea7925fd0c4332b985bda238.
+- All six public pages passed balanced-tag, duplicate-attribute/ID, ARIA target, local-file/internal-anchor, image decoding, dimensions, and alternative-text checks. Confirmed six ordered Instagram cards, four X embeds, four books, fourteen podcast players, four publications, unchanged Formspree endpoint, and six sitemap entries. Whitespace checks passed with CRLF recognized.
+- Browser inventory returns no available browsers, so rendered website layouts and third-party widgets could not be checked. No form submission, email, or social message was sent. Existing .DS_Store files, old CV deletion, and HEIC photos remain untouched.
+- Fetched origin and confirmed main matches origin/main before preparing publication.
+
+### Remaining work
+
+- Publish and verify changed pages, CV, sitemap, and four new images. Completed-book freshness beyond October 25 remains unverified unless the user supplies newer details.
+
 ## Entry template
 
 Copy this template for subsequent sessions and place new entries above this section. Dates use the project’s local timezone, America/Chicago.
