@@ -1130,6 +1130,45 @@ Running record of work on Prachi Garella’s personal website. Append an entry a
 
 - Published in commit `902f7fd`. [GitHub Pages deployment 41917126322](https://github.com/PrachiGarella/prachigarella.github.io/actions/runs/41917126322) completed successfully. All four changed pages, the CV, sitemap, and four new images return HTTP 200 and match local files byte for byte. Earlier local documentation checkpoints were included in this commit. No publication work remains. Completed-book freshness beyond October 25 and rendered browser checks remain unverified as noted above.
 
+## 2026-11-06 — Project checkpoint
+
+### Completed
+
+- Reviewed the worklog and latest Git history at the user's request. The November 4 website refresh is recorded in `902f7fd`; its successful live verification is recorded in `6b341ae`. Both commits were pushed during that session.
+- Confirmed the recorded refresh includes two newer Instagram cards, three newer X highlights, Kitchen and The Great Gatsby as featured current reads, and the October 28 master academic CV.
+- Preserved the confirmed completed-book selection: Down and Out in Paris and London (3/5, October 25) and Of Mice and Men (4/5, October 23), along with the historical ratings and future-improvement suggestions recorded above.
+
+### Validation and observations
+
+- Checked local Git history and working-tree status. This session changes documentation only; no new source audit, website rendering, or live deployment verification was performed. The latest recorded live verification remains November 4.
+- Completed-book freshness beyond October 25 remains unverified; no newer completion details have been supplied. The earlier browser-rendering limitation remains a record of checks unavailable during the refresh.
+- Existing .DS_Store changes, the old CV deletion, and untracked HEIC photos remain untouched.
+
+### Remaining work
+
+- No website implementation or publication work remains from the November 4 refresh. This checkpoint is saved locally in WORKLOG.md and is not committed or pushed.
+
+## 2026-12-31 — Refresh podcast, outreach, CV and Instagram
+
+### Completed
+
+- Added Season 3 episodes 4, 3 and 2 with Erez Lieberman Aiden, Yu-Dai Tsai and Andreas Karch, including summaries, UTC dates, YouTube players and listening links. Updated season navigation and featured the Aiden interview on the homepage.
+- Moved the November 17 multiverse talk to the top of Past public talks. The homepage now links to the archived talk. Preserved the old fragment for visitors following earlier links and replaced the ticket prompt with event details.
+- Copied the December 1 master academic CV unchanged and versioned all three CV links. Updated the sitemap for the five changed pages.
+- Featured the Crystal Cave hike, Christmas in Texas and Marie Curie’s Nobel Prizes. Retained four science or research posts and two personal posts in descending UTC order. Preserved the November 6 checkpoint.
+
+### Validation and observations
+
+- Matched the three full episodes against the [RSS feed](https://rss.buzzsprout.com/2192541.rss), Apple Podcasts, Spotify, the official YouTube channel and YouTube oEmbed. Verified that the other 14 episodes are unchanged.
+- Eventbrite marked the event ended. The December CV adds the November talk. Reviewed both pages using PDFKit and verified the website file matches the source. INSPIRE still lists the same four papers and publication statuses.
+- Read 11 Instagram posts from November 1 through December 31 through Windsor.ai and inspected the new previews. The public Goodreads pages and feeds did not yield a newer verified reading list. X did not supply current posts. Retained the previous books, dates, ratings and X selections.
+- Checked all six public pages for HTML structure, unique attributes and IDs, ARIA references, local links and anchors, decoded images, declared dimensions and alt text. Verified 17 podcast players, six Instagram cards, four X embeds, four books, the Formspree endpoint, sitemap and Git whitespace. Browser access was unavailable, so rendered layouts and media playback were not tested.
+- The user approved publication after verification. Local HEAD matched origin/main before the update. Excluded unrelated Finder files, HEIC photos and the old CV deletion.
+
+### Remaining work
+
+- Verify the GitHub Pages deployment and compare live files with the checked local copies.
+
 ## Entry template
 
 Copy this template for subsequent sessions and place new entries above this section. Dates use the project’s local timezone, America/Chicago.
