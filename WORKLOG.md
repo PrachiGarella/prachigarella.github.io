@@ -1167,7 +1167,7 @@ Running record of work on Prachi Garella’s personal website. Append an entry a
 
 ### Remaining work
 
-- Verify the GitHub Pages deployment and compare live files with the checked local copies.
+- Published in `aceb8e0`. [GitHub Pages deployment 53082310132](https://github.com/PrachiGarella/prachigarella.github.io/actions/runs/53082310132) succeeded. All five updated pages, three new images, outreach stylesheet, CV and sitemap returned HTTP 200 and matched the local files byte for byte. No publication work remains. Goodreads and X freshness, browser rendering and playback remain unverified as described above.
 
 ## Entry template
 
